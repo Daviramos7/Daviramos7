@@ -2,7 +2,7 @@
 
 Extract   : API REST (perfil, repositórios, eventos) + GraphQL (calendário de contribuições)
 Transform : KPIs, sequências, série semanal, heatmap hora x dia, testes de qualidade de dados
-Load      : dist/pipeline.svg · dist/heatmap.svg · dist/run_log.svg
+Load      : dist/pipeline.svg · dist/heatmap.svg · dist/atividade.svg · dist/run_log.svg
 
 Só stdlib. Uso: python scripts/github_etl.py [pasta_saida]
 """
@@ -291,6 +291,34 @@ for d in range(7):
              f'<text x="{px + 40 + w:.0f}" y="{yy + 14}" font-size="11" class="t fade" style="animation-delay:{2.1 + d * .12:.2f}s">{por_dia_semana[d]}</text>')
 heatmap_svg = svg(W, 260, c)
 
+# ---------- 2b) atividade.svg (últimos 31 dias) ----------
+ult = dias[-31:]
+c = [f'<text x="28" y="36" font-size="16" font-weight="700" class="t">Contribuições nos últimos {len(ult)} dias</text>'
+     f'<text x="28" y="56" font-size="12" class="m">{sum(v for _, v in ult)} contribuições · {sum(1 for _, v in ult if v)} dias ativos</text>']
+gx, gy, gw, gh = 40, 76, W - 68, 150
+mxa = max((v for _, v in ult), default=0) or 1
+c.append(f'<line x1="{gx}" x2="{gx + gw}" y1="{gy + gh}" y2="{gy + gh}" stroke="{LINE}"/>')
+for frac in (0.5, 1):
+    yy = gy + gh - gh * frac
+    c.append(f'<line x1="{gx}" x2="{gx + gw}" y1="{yy:.0f}" y2="{yy:.0f}" stroke="{LINE}" stroke-dasharray="3 5"/>'
+             f'<text x="{gx - 8}" y="{yy + 4:.0f}" text-anchor="end" font-size="10" class="m">{round(mxa * frac)}</text>')
+slot = gw / max(1, len(ult))
+for k, (d, v) in enumerate(ult):
+    h = gh * v / mxa
+    x = gx + k * slot + slot * 0.18
+    bw = slot * 0.64
+    cor = TEAL if v else LINE
+    altura = max(h, 2)
+    c.append(f'<rect x="{x:.1f}" y="{gy + gh:.1f}" width="{bw:.1f}" height="0" rx="3" fill="{cor}">'
+             f'<animate attributeName="height" from="0" to="{altura:.1f}" dur=".6s" begin="{.2 + k * .04:.2f}s" fill="freeze"/>'
+             f'<animate attributeName="y" from="{gy + gh:.1f}" to="{gy + gh - altura:.1f}" dur=".6s" begin="{.2 + k * .04:.2f}s" fill="freeze"/>'
+             f'<title>{d.strftime("%d/%m")}: {v}</title></rect>')
+    if v == mxa and v and k == max(i for i, (_, vv) in enumerate(ult) if vv == mxa):
+        c.append(f'<text x="{x + bw / 2:.1f}" y="{gy + gh - h - 6:.1f}" text-anchor="middle" font-size="11" class="t fade" style="animation-delay:{1 + k * .04:.2f}s">{v}</text>')
+    if k % 5 == 0 or k == len(ult) - 1:
+        c.append(f'<text x="{x + bw / 2:.1f}" y="{gy + gh + 16}" text-anchor="middle" font-size="10" class="m">{d.strftime("%d/%m")}</text>')
+atividade_svg = svg(W, 260, c)
+
 # ---------- 3) run_log.svg (estilo dbt) ----------
 etapa("load", "pipeline.svg e heatmap.svg renderizados", t_load)
 linhas = [(f"$ python github_etl.py --user {USER}", "t")]
@@ -312,7 +340,7 @@ c.append(f'<text x="24" y="{yfim}" font-size="12.5" class="c blink fade" {MONO} 
 run_log_svg = svg(W, yfim + 22, c)
 
 os.makedirs(OUT_DIR, exist_ok=True)
-for nome, conteudo in [("pipeline.svg", pipeline_svg), ("heatmap.svg", heatmap_svg), ("run_log.svg", run_log_svg)]:
+for nome, conteudo in [("pipeline.svg", pipeline_svg), ("heatmap.svg", heatmap_svg), ("atividade.svg", atividade_svg), ("run_log.svg", run_log_svg)]:
     with open(os.path.join(OUT_DIR, nome), "w", encoding="utf-8") as f:
         f.write(conteudo)
 print(f"ok: {OUT_DIR}/ | testes {passou}/{len(testes)} | kpis={kpis} | sequência {atual}/{maior} | heat={commits_eventos}")

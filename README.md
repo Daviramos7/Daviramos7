@@ -4,10 +4,10 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=19B5A5&center=true&vCenter=true&width=800&lines=Python+%E2%80%A2+SQL+%E2%80%A2+ETL+%E2%80%A2+FastAPI+%E2%80%A2+PySpark+%E2%80%A2+PostgreSQL;Transformando+dados+brutos+em+solu%C3%A7%C3%B5es+confi%C3%A1veis)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daviramosferreira/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0D1621?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-eight-ivory-17.vercel.app/)
-[![E-mail](https://img.shields.io/badge/E--mail-19B5A5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daviramoswork@gmail.com)
-[![Localização](https://img.shields.io/badge/Recife--PE-34495E?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&cacheSeconds=86400)](https://www.linkedin.com/in/daviramosferreira/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0D1621?style=for-the-badge&logo=vercel&logoColor=white&cacheSeconds=86400)](https://portfolio-eight-ivory-17.vercel.app/)
+[![E-mail](https://img.shields.io/badge/E--mail-19B5A5?style=for-the-badge&logo=gmail&logoColor=white&cacheSeconds=86400)](mailto:daviramoswork@gmail.com)
+[![Localização](https://img.shields.io/badge/Recife--PE-34495E?style=for-the-badge&logo=googlemaps&logoColor=white&cacheSeconds=86400)](#)
 
 </div>
 
@@ -49,7 +49,7 @@ Participo do desenvolvimento de uma solução interna para ingestão, validaçã
 
 <div align="center">
 
-[![Conheça todos os projetos](https://img.shields.io/badge/Conhe%C3%A7a%20todos%20os%20projetos-19B5A5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Daviramos7?tab=repositories)
+[![Conheça todos os projetos](https://img.shields.io/badge/Conhe%C3%A7a%20todos%20os%20projetos-19B5A5?style=for-the-badge&logo=github&logoColor=white&cacheSeconds=86400)](https://github.com/Daviramos7?tab=repositories)
 
 </div>
 
@@ -59,40 +59,40 @@ Participo do desenvolvimento de uma solução interna para ingestão, validaçã
 
 ### Dados e processamento
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL-19B5A5?style=flat-square&logo=databricks&logoColor=white)
-![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=flat-square&logo=apache&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&cacheSeconds=86400)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white&cacheSeconds=86400)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white&cacheSeconds=86400)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white&cacheSeconds=86400)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white&cacheSeconds=86400)
+![ETL](https://img.shields.io/badge/ETL-19B5A5?style=flat-square&logo=databricks&logoColor=white&cacheSeconds=86400)
+![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=flat-square&logo=apache&logoColor=white&cacheSeconds=86400)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white&cacheSeconds=86400)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black&cacheSeconds=86400)
 
 ### Backend e aplicações
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-0D1621?style=flat-square&logo=swagger&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&cacheSeconds=86400)
+![REST API](https://img.shields.io/badge/REST%20API-0D1621?style=flat-square&logo=swagger&logoColor=white&cacheSeconds=86400)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white&cacheSeconds=86400)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&cacheSeconds=86400)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB&cacheSeconds=86400)
 
 ### Visualização e ferramentas
 
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white&cacheSeconds=86400)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white&cacheSeconds=86400)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black&cacheSeconds=86400)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white&cacheSeconds=86400)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white&cacheSeconds=86400)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white&cacheSeconds=86400)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white&cacheSeconds=86400)
 
 ### IA aplicada
 
-![LLM tool calling](https://img.shields.io/badge/LLM%20tool%20calling-19B5A5?style=flat-square)
-![Evals](https://img.shields.io/badge/Evals-0D1621?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![LLM tool calling](https://img.shields.io/badge/LLM%20tool%20calling-19B5A5?style=flat-square&cacheSeconds=86400)
+![Evals](https://img.shields.io/badge/Evals-0D1621?style=flat-square&cacheSeconds=86400)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white&cacheSeconds=86400)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white&cacheSeconds=86400)
 
 ---
 
@@ -119,9 +119,9 @@ Na Secretaria Municipal da Fazenda, contribuo com:
 
 <br /><br />
 
-![Python](https://img.shields.io/badge/Linguagem%20principal-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Dados](https://img.shields.io/badge/Foco-Engenharia%20de%20Dados-19B5A5?style=flat-square&logo=databricks&logoColor=white)
-![Backend](https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Python](https://img.shields.io/badge/Linguagem%20principal-Python-3776AB?style=flat-square&logo=python&logoColor=white&cacheSeconds=86400)
+![Dados](https://img.shields.io/badge/Foco-Engenharia%20de%20Dados-19B5A5?style=flat-square&logo=databricks&logoColor=white&cacheSeconds=86400)
+![Backend](https://img.shields.io/badge/Backend-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white&cacheSeconds=86400)
 
 <br /><br />
 
@@ -129,7 +129,7 @@ Na Secretaria Municipal da Fazenda, contribuo com:
 
 <br /><br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Daviramos7&bg_color=0D1621&color=FFFFFF&line=19B5A5&point=FFFFFF&area=true&area_color=19B5A5&hide_border=true&radius=10&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%2031%20dias" width="100%" alt="Gráfico de contribuições recentes" />
+<img src="https://raw.githubusercontent.com/Daviramos7/Daviramos7/output/atividade.svg" width="100%" alt="Contribuições nos últimos 31 dias" />
 
 <br /><br />
 

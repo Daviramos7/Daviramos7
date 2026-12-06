@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="260" viewBox="0 0 850 260" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif"><style>
+.t{fill:#FFFFFF} .m{fill:#8B9BB4} .c{fill:#19B5A5} .b{fill:#50ABF1} .ok{fill:#2ECC71} .err{fill:#E74C3C}
+.fade{opacity:0;animation:fade .7s ease forwards}
+@keyframes fade{to{opacity:1}}
+.up{opacity:0;animation:up .7s ease forwards}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.blink{animation:pulse 1s steps(1) infinite}
+.dash{stroke-dasharray:6 6;animation:dash 1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-12}}
+.glow{animation:glow 2.4s ease-in-out infinite}
+@keyframes glow{0%,100%{stroke-opacity:.35}50%{stroke-opacity:1}}
+</style><rect width="850" height="260" rx="14" fill="#0D1621" stroke="#34495E"/><text x="28" y="36" font-size="16" font-weight="700" class="t">Contribuições nos últimos 31 dias</text><text x="28" y="56" font-size="12" class="m">226 contribuições · 14 dias ativos</text>
+<line x1="40" x2="822" y1="226" y2="226" stroke="#34495E"/>
+<line x1="40" x2="822" y1="151" y2="151" stroke="#34495E" stroke-dasharray="3 5"/><text x="32" y="155" text-anchor="end" font-size="10" class="m">45</text>
+<line x1="40" x2="822" y1="76" y2="76" stroke="#34495E" stroke-dasharray="3 5"/><text x="32" y="80" text-anchor="end" font-size="10" class="m">90</text>
+<rect x="44.5" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="0.20s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="0.20s" fill="freeze"/><title>06/11: 0</title></rect>
+<text x="52.6" y="242" text-anchor="middle" font-size="10" class="m">06/11</text>
+<rect x="69.8" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="13.3" dur=".6s" begin="0.24s" fill="freeze"/><animate attributeName="y" from="226.0" to="212.7" dur=".6s" begin="0.24s" fill="freeze"/><title>07/11: 8</title></rect>
+<rect x="95.0" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="53.3" dur=".6s" begin="0.28s" fill="freeze"/><animate attributeName="y" from="226.0" to="172.7" dur=".6s" begin="0.28s" fill="freeze"/><title>08/11: 32</title></rect>
+<rect x="120.2" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="0.32s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="0.32s" fill="freeze"/><title>09/11: 0</title></rect>
+<rect x="145.4" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="0.36s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="0.36s" fill="freeze"/><title>10/11: 0</title></rect>
+<rect x="170.7" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="0.40s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="0.40s" fill="freeze"/><title>11/11: 0</title></rect>
+<text x="178.7" y="242" text-anchor="middle" font-size="10" class="m">11/11</text>
+<rect x="195.9" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="0.44s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="0.44s" fill="freeze"/><title>12/11: 0</title></rect>
+<rect x="221.1" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="0.48s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="0.48s" fill="freeze"/><title>13/11: 0</title></rect>
+<rect x="246.3" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="0.52s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="0.52s" fill="freeze"/><title>14/11: 0</title></rect>
+<rect x="271.6" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="0.56s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="0.56s" fill="freeze"/><title>15/11: 0</title></rect>
+<rect x="296.8" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="0.60s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="0.60s" fill="freeze"/><title>16/11: 0</title></rect>
+<text x="304.9" y="242" text-anchor="middle" font-size="10" class="m">16/11</text>
+<rect x="322.0" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="3.3" dur=".6s" begin="0.64s" fill="freeze"/><animate attributeName="y" from="226.0" to="222.7" dur=".6s" begin="0.64s" fill="freeze"/><title>17/11: 2</title></rect>
+<rect x="347.3" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="13.3" dur=".6s" begin="0.68s" fill="freeze"/><animate attributeName="y" from="226.0" to="212.7" dur=".6s" begin="0.68s" fill="freeze"/><title>18/11: 8</title></rect>
+<rect x="372.5" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="23.3" dur=".6s" begin="0.72s" fill="freeze"/><animate attributeName="y" from="226.0" to="202.7" dur=".6s" begin="0.72s" fill="freeze"/><title>19/11: 14</title></rect>
+<rect x="397.7" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="3.3" dur=".6s" begin="0.76s" fill="freeze"/><animate attributeName="y" from="226.0" to="222.7" dur=".6s" begin="0.76s" fill="freeze"/><title>20/11: 2</title></rect>
+<rect x="422.9" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="35.0" dur=".6s" begin="0.80s" fill="freeze"/><animate attributeName="y" from="226.0" to="191.0" dur=".6s" begin="0.80s" fill="freeze"/><title>21/11: 21</title></rect>
+<text x="431.0" y="242" text-anchor="middle" font-size="10" class="m">21/11</text>
+<rect x="448.2" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="150.0" dur=".6s" begin="0.84s" fill="freeze"/><animate attributeName="y" from="226.0" to="76.0" dur=".6s" begin="0.84s" fill="freeze"/><title>22/11: 90</title></rect>
+<text x="456.2" y="70.0" text-anchor="middle" font-size="11" class="t fade" style="animation-delay:1.64s">90</text>
+<rect x="473.4" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="3.3" dur=".6s" begin="0.88s" fill="freeze"/><animate attributeName="y" from="226.0" to="222.7" dur=".6s" begin="0.88s" fill="freeze"/><title>23/11: 2</title></rect>
+<rect x="498.6" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="0.92s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="0.92s" fill="freeze"/><title>24/11: 0</title></rect>
+<rect x="523.8" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="0.96s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="0.96s" fill="freeze"/><title>25/11: 0</title></rect>
+<rect x="549.1" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="1.00s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="1.00s" fill="freeze"/><title>26/11: 0</title></rect>
+<text x="557.1" y="242" text-anchor="middle" font-size="10" class="m">26/11</text>
+<rect x="574.3" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="1.04s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="1.04s" fill="freeze"/><title>27/11: 0</title></rect>
+<rect x="599.5" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="1.08s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="1.08s" fill="freeze"/><title>28/11: 0</title></rect>
+<rect x="624.7" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="6.7" dur=".6s" begin="1.12s" fill="freeze"/><animate attributeName="y" from="226.0" to="219.3" dur=".6s" begin="1.12s" fill="freeze"/><title>29/11: 4</title></rect>
+<rect x="650.0" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="1.16s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="1.16s" fill="freeze"/><title>30/11: 0</title></rect>
+<rect x="675.2" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="16.7" dur=".6s" begin="1.20s" fill="freeze"/><animate attributeName="y" from="226.0" to="209.3" dur=".6s" begin="1.20s" fill="freeze"/><title>01/12: 10</title></rect>
+<text x="683.3" y="242" text-anchor="middle" font-size="10" class="m">01/12</text>
+<rect x="700.4" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="1.24s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="1.24s" fill="freeze"/><title>02/12: 0</title></rect>
+<rect x="725.6" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="16.7" dur=".6s" begin="1.28s" fill="freeze"/><animate attributeName="y" from="226.0" to="209.3" dur=".6s" begin="1.28s" fill="freeze"/><title>03/12: 10</title></rect>
+<rect x="750.9" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="13.3" dur=".6s" begin="1.32s" fill="freeze"/><animate attributeName="y" from="226.0" to="212.7" dur=".6s" begin="1.32s" fill="freeze"/><title>04/12: 8</title></rect>
+<rect x="776.1" y="226.0" width="16.1" height="0" rx="3" fill="#19B5A5"><animate attributeName="height" from="0" to="25.0" dur=".6s" begin="1.36s" fill="freeze"/><animate attributeName="y" from="226.0" to="201.0" dur=".6s" begin="1.36s" fill="freeze"/><title>05/12: 15</title></rect>
+<rect x="801.3" y="226.0" width="16.1" height="0" rx="3" fill="#34495E"><animate attributeName="height" from="0" to="2.0" dur=".6s" begin="1.40s" fill="freeze"/><animate attributeName="y" from="226.0" to="224.0" dur=".6s" begin="1.40s" fill="freeze"/><title>06/12: 0</title></rect>
+<text x="809.4" y="242" text-anchor="middle" font-size="10" class="m">06/12</text></svg>
